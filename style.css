@@ -252,7 +252,7 @@ h1.hero-name {
 
 .hero-desc,
 .about-body {
-  font-size: clamp(1rem, 2vw, 1.6rem);
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
   line-height: 1.75;
   color: var(--muted);
   max-width: 38ch;
@@ -545,7 +545,7 @@ PROJECTS
 }
 
 .project-title {
-  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-size: clamp(1.2rem, 1rem + 0.6vw, 1.45rem);
   margin-bottom: 0.75rem;
 }
 
@@ -558,8 +558,8 @@ PROJECTS
 }
 
 .project-desc {
-  font-size: clamp(0.88rem, 2vw, 1.2rem);
-  line-height: 1.7;
+  font-size: clamp(0.9rem, 0.85rem + 0.25vw, 1rem); /* 14,4px → 16px */
+  line-height: 1.6;
   color: var(--muted);
 }
 
